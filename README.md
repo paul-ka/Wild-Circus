@@ -6,8 +6,6 @@
 
 Realization of a mini site for a circus
 
-URL : http://paulka.site-rezoo.fr/wild_circus/
-
 Technical details :
 
 * Using SESSION to manage the English and French version.
@@ -20,8 +18,6 @@ Technical details :
 ## Travail pour l'intégration de la Wild Code School
 
 Réalisation d'un mini site pour un cirque
-
-URL : http://paulka.site-rezoo.fr/wild_circus/
 
 Détails techniques :
 
